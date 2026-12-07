@@ -381,7 +381,7 @@ const CAT_META = {
 
 /* Empty initial state; populated directly from config.json (Single Source of Truth) */
 const DEF = {
-  wa: '918730074910',
+  wa: '917630850037',
   hours: [['Sun – Sat', '9:00 AM – 9:00 PM']],
   services: [],
   banner: { on: false, en: '', bn: '', link: '' },
@@ -682,7 +682,7 @@ function out() {
 }
 
 function check(c) {
-  if (!/^\d{8,15}$/.test(c.wa)) return 'WhatsApp number must be 8–15 digits with country code, e.g. 918730074910.';
+  if (!/^\d{8,15}$/.test(c.wa)) return 'WhatsApp number must be 8–15 digits with country code, e.g. 917630850037.';
   if (!c.services.length) return 'Please keep at least 1 service in your price list.';
   const si = c.services.findIndex(s => !s.name || !s.p1);
   if (si > -1) return 'Service #' + (si + 1) + ' needs both an English name and a starting price.';

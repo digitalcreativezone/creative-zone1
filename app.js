@@ -3,7 +3,7 @@
 
   let SERVICES = [];
   let HOURS = [['Sun – Sat', '9:00 AM – 9:00 PM']];
-  let WA_NUMBER = '918730074910';
+  let WA_NUMBER = '917630850037';
   let cfg = null;
   let offerClosed = false;
   let lang = 'en';
